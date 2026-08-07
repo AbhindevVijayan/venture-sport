@@ -1,0 +1,1295 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #ffffff;
+    color: #111;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.container {
+    width: 100%;
+    max-width: 1600px;
+    margin: auto;
+}
+
+/*=================================
+HEADER
+=================================*/
+
+.header {
+
+    background: #c86152;
+
+    height: 58px;
+
+}
+
+.header .container {
+
+    max-width: 1450px;
+
+    margin: auto;
+
+    height: 100%;
+
+    padding: 0 48px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.nav-left {
+
+    display: flex;
+
+    gap: 34px;
+
+    align-items: center;
+
+}
+
+.nav-left a {
+
+    text-decoration: none;
+
+    color: #111;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    letter-spacing: -.2px;
+
+}
+
+.nav-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+
+}
+
+.currency {
+
+    border: none;
+
+    background: none;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    cursor: pointer;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    color: #111;
+
+}
+
+.icon {
+
+    border: none;
+
+    background: none;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+.icon svg {
+
+    width: 22px;
+
+    height: 22px;
+
+    stroke: #111;
+
+    stroke-width: 1.8;
+
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+
+    background: #c86152;
+
+    padding: 40px 18px 25px;
+
+}
+
+.hero-text {
+
+    max-width: 100%;
+
+}
+
+.hero-text p {
+
+    width: 240px;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    margin-bottom: 55px;
+
+    color: #111;
+
+}
+
+.hero-text h1 {
+
+    font-family: 'Chivo', sans-serif;
+
+    font-weight: 900;
+
+    font-size: 65px;
+
+    line-height: .88;
+
+    letter-spacing: -4px;
+
+    color: #111;
+
+}
+
+/* =========================================
+   COLLECTION GRID
+========================================= */
+
+.collections {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 10px;
+
+    padding: 10px;
+
+    background: #fff;
+
+}
+
+.collection-card {
+
+    position: relative;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    background: #f3f3f3;
+    transition: .35s;
+
+}
+
+.collection-card img {
+
+    width: 100%;
+
+    aspect-ratio: 1/1;
+
+    object-fit: cover;
+
+    transition: transform .6s ease;
+
+}
+
+.collection-item:hover h3 {
+
+    color: #c86152;
+
+}
+
+.collection-item:hover img {
+
+    transform: scale(1.08);
+
+}
+
+
+.collection-card h3 {
+
+    position: absolute;
+
+    left: 18px;
+
+    bottom: 18px;
+
+    margin: 0;
+
+    color: #fff;
+
+    font-family: "Chivo", sans-serif;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    z-index: 2;
+
+    letter-spacing: 2px;
+
+    text-shadow: 0 2px 8px rgba(0, 0, 0, .45);
+
+}
+
+.collection-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, .55),
+            rgba(0, 0, 0, .08));
+
+    z-index: 1;
+
+}
+
+
+
+/* =========================================
+   PLACEHOLDER IMAGE
+========================================= */
+
+.placeholder {
+
+    width: 100%;
+
+    aspect-ratio: 1/1;
+
+    background: #efefef;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #999;
+
+    font-size: 12px;
+
+}
+
+/* =========================================
+   FEATURED PRODUCT
+========================================= */
+
+.featured-product {
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 0;
+
+    margin: 0;
+
+    background: #fff;
+    padding: 90px 60px;
+
+}
+
+.featured-image {
+
+    width: 100%;
+
+    overflow: hidden;
+
+}
+
+.featured-image img {
+
+    width: 90%;
+
+    aspect-ratio: 1/1.05;
+
+    object-fit: cover;
+
+}
+
+.featured-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    padding: 38px 22px;
+
+}
+
+.featured-label {
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 18px;
+
+}
+
+.featured-title {
+
+    font-family: 'Chivo', sans-serif;
+
+    font-size: 42px;
+
+    line-height: .95;
+
+    font-weight: 900;
+
+    margin-bottom: 18px;
+
+}
+
+.featured-desc {
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    color: #555;
+
+    max-width: 420px;
+
+    margin-bottom: 28px;
+
+}
+
+.featured-price {
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    margin-bottom: 28px;
+
+}
+
+.shop-btn {
+
+    width: max-content;
+
+    padding: 14px 34px;
+
+    background: #111;
+
+    color: #fff;
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+    transition: .3s;
+
+}
+
+.shop-btn:hover {
+
+    background: #333;
+
+}
+
+/* =========================================
+   PRODUCT GRID
+========================================= */
+
+.products {
+
+    padding: 60px 12px;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 14px;
+
+}
+
+.product {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.product img {
+
+    width: 100%;
+
+    aspect-ratio: 0.8;
+
+    object-fit: cover;
+
+    background: #efefef;
+
+}
+
+.product-name {
+
+    margin-top: 14px;
+
+    font-size: 12px;
+
+    text-transform: uppercase;
+
+    font-family: 'Chivo', sans-serif;
+
+}
+
+.product-price {
+
+    margin-top: 6px;
+
+    color: #666;
+
+    font-size: 13px;
+
+}
+
+/* =========================================
+   COLLECTION STRIP
+========================================= */
+
+.collection-strip {
+
+    padding: 80px 0;
+
+    overflow: hidden;
+    width: 100%;
+    cursor: grab;
+    user-select: none;
+
+}
+
+.collection-strip:active {
+
+    cursor: grabbing;
+
+}
+
+
+.collection-track {
+
+    display: flex;
+
+    gap: 24px;
+
+    padding-left: 0 40px;
+
+    transition: transform .08s linear;
+
+}
+
+.collection-item {
+
+    min-width: 370px;
+    flex: 0;
+    text-decoration: none;
+
+    color: inherit;
+
+    display: block;
+
+    position: relative;
+
+}
+
+.collection-item img {
+
+    width: 100%;
+
+    height: 400px;
+
+    object-fit: cover;
+
+    pointer-events: none;
+
+}
+
+.collection-item h3 {
+
+    margin-top: 18px;
+
+    font-family: 'Chivo', sans-serif;
+
+    font-size: 20px;
+
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* =========================================
+   SPACING
+========================================= */
+
+section {
+
+    width: 100%;
+
+}
+
+main {
+
+    background: #fff;
+
+}
+
+/* =========================================
+   SHOP NOW MARQUEE
+========================================= */
+
+.marquee {
+
+    width: 100%;
+
+    background: #111;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    padding: 18px 0;
+
+}
+
+.marquee-track {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    animation: marquee 18s linear infinite;
+
+}
+
+.marquee-track span {
+
+    color: #fff;
+
+    font-family: 'Chivo', sans-serif;
+
+    font-size: 34px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    margin-right: 70px;
+
+    text-transform: uppercase;
+
+}
+
+@keyframes marquee {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+
+    background: #d8d5d5;
+
+    padding: 90px 18px 50px;
+
+}
+
+.footer-logo {
+
+    font-family: 'Chivo', sans-serif;
+
+    font-size: 72px;
+
+    font-weight: 900;
+
+    line-height: .9;
+
+    letter-spacing: -4px;
+
+    margin-bottom: 60px;
+
+}
+
+.footer-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+
+}
+
+.footer-column h4 {
+
+    font-size: 12px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 18px;
+
+    font-family: 'Chivo', sans-serif;
+
+}
+
+.footer-column a {
+
+    display: block;
+
+    text-decoration: none;
+
+    color: #555;
+
+    margin-bottom: 10px;
+
+    font-size: 14px;
+
+    transition: .25s;
+
+}
+
+.footer-column a:hover {
+
+    color: #111;
+
+}
+
+/* =========================================
+   HOVER EFFECTS
+========================================= */
+
+.collection-card {
+
+    overflow: hidden;
+
+}
+
+.collection-card img {
+
+    width: 100%;
+
+    aspect-ratio: 1/1;
+
+    object-fit: cover;
+
+    transition: transform .6s ease;
+
+}
+
+.collection-card:hover img {
+
+    transform: scale(1.08);
+
+}
+
+.product {
+
+    cursor: pointer;
+
+}
+
+.product img {
+
+    transition: transform .45s ease;
+
+}
+
+.product:hover img {
+
+    transform: scale(1.05);
+
+}
+
+.featured-image {
+
+    overflow: hidden;
+
+}
+
+.featured-image img {
+
+    transition: transform .5s ease;
+
+}
+
+.featured-product:hover .featured-image img {
+
+    transform: scale(1.04);
+
+}
+
+/* =========================================
+   DESKTOP
+========================================= */
+
+@media(min-width:992px) {
+
+    .hero {
+
+        min-height: 520px;
+
+        padding: 110px 45px 60px;
+
+    }
+
+    .hero-text p {
+
+        width: 320px;
+
+        font-size: 13px;
+
+    }
+
+    .hero-text h1 {
+
+        font-size: 160px;
+
+        letter-spacing: -8px;
+
+    }
+
+    .collections {
+
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 18px;
+
+        padding: 18px;
+
+    }
+
+    .featured-product {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .products {
+
+        grid-template-columns: repeat(4, 1fr);
+
+        padding: 80px 20px;
+
+        gap: 22px;
+
+    }
+
+    .footer-logo {
+
+        font-size: 180px;
+
+        letter-spacing: -10px;
+
+    }
+
+    .footer-grid {
+
+        grid-template-columns: repeat(4, 1fr);
+
+    }
+
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media(min-width:1400px) {
+
+    .collections {
+
+        grid-template-columns: repeat(6, 1fr);
+
+    }
+
+    .hero-text h1 {
+
+        font-size: 140px;
+
+    }
+
+}
+
+/* ======================================
+SHOP BY ADVENTURE
+====================================== */
+
+.adventure-menu {
+
+    background: #d8d5d5;
+
+    margin-top: 80px;
+
+    border-top: 1px solid #ececec;
+
+}
+
+.adventure-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 34px 28px;
+
+    border-bottom: 1px solid #ececec;
+
+    text-decoration: none;
+
+    color: #111;
+
+    transition: .35s;
+
+}
+
+.adventure-item span:first-child {
+
+    font-family: "Chivo", sans-serif;
+
+    font-size: 38px;
+
+    font-weight: 700;
+
+    letter-spacing: -1px;
+
+}
+
+.adventure-item span:last-child {
+
+    font-size: 28px;
+
+    transform: translateX(-12px);
+
+    opacity: 0;
+
+    transition: .35s;
+
+}
+
+.adventure-item:hover {
+
+    background: #111;
+
+    color: #fff;
+
+}
+
+.adventure-item:hover span:last-child {
+
+    transform: translateX(0);
+
+    opacity: 1;
+
+}
+
+/*=========================================
+WHY SECTION
+=========================================*/
+
+.why-section {
+
+    padding: 110px 8%;
+
+    background: #fff;
+
+}
+
+.why-header {
+
+    margin-bottom: 70px;
+
+}
+
+.why-header p {
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 18px;
+
+}
+
+.why-header h2 {
+
+    font-family: "Chivo", sans-serif;
+
+    font-size: 70px;
+
+    line-height: .95;
+
+}
+
+.why-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 28px;
+
+}
+
+.why-card {
+
+    border: 1px solid #ececec;
+
+    padding: 45px;
+
+    transition: .35s;
+
+}
+
+.why-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .08);
+
+}
+
+.why-icon {
+
+    font-size: 42px;
+
+    margin-bottom: 22px;
+
+}
+
+.why-card h3 {
+
+    font-family: "Chivo", sans-serif;
+
+    font-size: 24px;
+
+    margin-bottom: 16px;
+
+}
+
+.why-card p {
+
+    color: #666;
+
+    line-height: 1.7;
+
+}
+
+.currency-dropdown {
+
+    position: relative;
+
+}
+
+.currency-btn {
+
+    border: none;
+
+    background: none;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    cursor: pointer;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+}
+
+.currency-btn svg {
+
+    width: 18px;
+
+    height: 18px;
+
+}
+
+.currency-menu {
+
+    position: absolute;
+
+    top: 36px;
+
+    right: 0;
+
+    background: #c86152;
+
+    border: 1px solid #ddd;
+
+    list-style: none;
+
+    display: none;
+
+    min-width: 70px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
+
+}
+
+.currency-menu li {
+
+    padding: 10px 16px;
+
+    cursor: pointer;
+
+}
+
+.currency-menu li:hover {
+
+    background: #f3f3f3;
+
+}
+
+.currency-menu.show {
+
+    display: block;
+
+}
+
+.account-modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, .35);
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    padding-top: 90px;
+
+    z-index: 9999;
+
+}
+
+.account-modal.show {
+
+    display: flex;
+
+}
+
+.account-card {
+
+    width: 450px;
+
+    background: #fff;
+
+    border-radius: 10px;
+
+    padding: 28px;
+
+    position: relative;
+
+}
+
+.close-modal {
+
+    position: absolute;
+
+    right: 20px;
+
+    top: 20px;
+
+    border: none;
+
+    background: #f3f3f3;
+
+    width: 42px;
+
+    height: 42px;
+
+    cursor: pointer;
+
+}
+
+.shop-btn {
+
+    width: 100%;
+
+    height: 58px;
+
+    margin: 28px 0;
+
+    border: none;
+
+    background: #5a31f4;
+
+    color: #fff;
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+}
+
+.divider {
+
+    text-align: center;
+
+    margin: 18px 0;
+
+    color: #777;
+
+}
+
+.email-box {
+
+    display: flex;
+
+    border: 1px solid #ddd;
+
+    margin: 20px 0;
+
+}
+
+.email-box input {
+
+    flex: 1;
+
+    border: none;
+
+    padding: 18px;
+
+    font-size: 18px;
+
+    outline: none;
+
+}
+
+.email-box button {
+
+    width: 60px;
+
+    border: none;
+
+    background: white;
+
+    cursor: pointer;
+
+}
+
+.newsletter {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 24px;
+
+}
+
+.account-links {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 16px;
+
+}
+
+.account-links button {
+
+    height: 62px;
+
+    border: 1px solid #ddd;
+
+    background: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+}

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Peacock</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container">
+
+            <nav class="nav-left">
+
+                <a href="#">HOME</a>
+                <a href="#">COLLECTIONS</a>
+                <a href="#">CONTACT</a>
+
+            </nav>
+
+            <div class="nav-right">
+
+                <div class="currency-dropdown">
+
+                    <button class="currency-btn">
+
+                        <span id="selectedCurrency">USD</span>
+
+                        <i data-lucide="chevron-down"></i>
+
+                    </button>
+
+                    <ul class="currency-menu">
+
+                        <li data-value="USD">USD</li>
+
+                        <li data-value="INR">INR</li>
+
+                    </ul>
+
+                </div>
+
+                <button class="icon">
+                    <i data-lucide="search"></i>
+                </button>
+
+                <button class="icon" id="accountBtn">
+                    <i data-lucide="user"></i>
+                </button>
+
+                <button class="icon">
+                    <i data-lucide="shopping-bag"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <p>
+
+                Adventure begins with the right gear.
+                From rugged mountain trails to open roads, Venture Sport equips every explorer with reliable outdoor
+                essentials.
+            </p>
+
+            <h1>
+
+                Venture-sport
+
+            </h1>
+
+        </div>
+
+    </section>
+
+    <main>
+
+        <!-- ================= COLLECTIONS ================= -->
+
+        <section class="collections">
+
+            <div class="collection-card">
+                <img src="assets/images/cycle.jpeg" alt="Cycling">
+                <h3>CYCLING</h3>
+            </div>
+
+            <div class="collection-card">
+                <img src="assets/images/sports.jpeg" alt="Hiking">
+                <h3>SPORTS</h3>
+            </div>
+
+            <div class="collection-card">
+                <img src="assets/images/camping.jpeg" alt="Camping">
+                <h3>CAMPING</h3>
+            </div>
+
+            <div class="collection-card">
+                <img src="assets/images/climbing.jpeg" alt="Climbing">
+                <h3>CLIMBING</h3>
+            </div>
+
+            <div class="collection-card">
+                <img src="assets/images/running.jpeg" alt="Running">
+                <h3>RUNNING</h3>
+            </div>
+
+            <div class="collection-card">
+                <img src="assets/images/gym.jpeg" alt="Fitness">
+                <h3>FITNESS</h3>
+            </div>
+
+        </section>
+
+        <!-- ================= FEATURED ================= -->
+
+        <section class="featured-product">
+
+            <div class="featured-image">
+
+                <img src="assets/images/image2.jpeg" alt="Carbon Mountain Bike">
+
+            </div>
+
+            <div class="featured-content">
+
+                <p class="featured-label">
+                    FEATURED ADVENTURE
+                </p>
+
+                <h2 class="featured-title">
+
+                    Carbon Trail X1
+
+                </h2>
+
+                <p class="featured-desc">
+
+                    Built for riders who demand speed, control and confidence.
+                    Lightweight carbon frame, hydraulic disc brakes and premium
+                    suspension designed for every trail.
+
+                </p>
+
+                <div class="featured-price">
+
+                    ₹2,49,999
+
+                </div>
+
+                <button class="shop-btn">
+
+                    SHOP BIKES
+
+                </button>
+
+            </div>
+
+        </section>
+        <!-- =======================================
+SHOP BY ADVENTURE
+======================================= -->
+
+        <section class="adventure-menu">
+
+            <a href="#" class="adventure-item">
+                <span>CYCLING</span>
+                <span>→</span>
+            </a>
+
+            <a href="#" class="adventure-item">
+                <span>SPORTS</span>
+                <span>→</span>
+            </a>
+
+            <a href="file:///C:/Users/HP/Downloads/peacock/collections/camping.html" class="adventure-item">
+                <span>CAMPING</span>
+                <span>→</span>
+            </a>
+
+            <a href="#" class="adventure-item">
+                <span>CLIMBING</span>
+                <span>→</span>
+            </a>
+
+            <a href="#" class="adventure-item">
+                <span>RUNNING</span>
+                <span>→</span>
+            </a>
+
+            <a href="#" class="adventure-item">
+                <span>FITNESS</span>
+                <span>→</span>
+            </a>
+
+        </section>
+        <section class="why-section">
+
+            <div class="why-header">
+
+                <p>WHY CHOOSE US</p>
+
+                <h2>
+                    Built For Every
+                    <br>
+                    Adventure.
+                </h2>
+
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-card">
+
+                    <div class="why-icon">🚴</div>
+
+                    <h3>Premium Equipment</h3>
+
+                    <p>
+                        Carefully selected cycling and outdoor gear from trusted brands.
+                    </p>
+
+                </div>
+
+                <div class="why-card">
+
+                    <div class="why-icon">🏔</div>
+
+                    <h3>Adventure Ready</h3>
+
+                    <p>
+                        Designed to perform on roads, mountains and every trail in between.
+                    </p>
+
+                </div>
+
+                <div class="why-card">
+
+                    <div class="why-icon">🚚</div>
+
+                    <h3>Fast Shipping</h3>
+
+                    <p>
+                        Quick delivery across India with secure packaging.
+                    </p>
+
+                </div>
+
+                <div class="why-card">
+
+                    <div class="why-icon">🛡</div>
+
+                    <h3>Lifetime Support</h3>
+
+                    <p>
+                        Our team is always ready to help you choose the right equipment.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= PRODUCTS ================= -->
+
+        <section class="products">
+
+            <div class="product">
+                <img src="assets/images/image5.webp" alt="">
+                <div class="product-name">Classic Tee</div>
+                <div class="product-price">$39.00</div>
+            </div>
+
+            <div class="product">
+                <img src="assets/images/cricket.jpeg" alt="">
+                <div class="product-name">Cricket Kit</div>
+                <div class="product-price">$69.00</div>
+            </div>
+
+            <div class="product">
+                <img src="assets/images/skating.jpeg" alt="">
+                <div class="product-name">Skating</div>
+                <div class="product-price">$79.00</div>
+            </div>
+
+            <div class="product">
+                <img src="assets/images/hockey.jpeg" alt="">
+                <div class="product-name">Hockey Kit</div>
+                <div class="product-price">$59.00</div>
+            </div>
+
+        </section>
+
+        <!-- ================= COLLECTION STRIP ================= -->
+
+        <section class="collection-strip">
+
+            <div class="collection-track">
+
+                <a href="collections/cycling.html" class="collection-item">
+                    <img src="assets/images/cycle2.jpeg" alt="">
+                    <h3>BIKES</h3>
+                </a>
+
+                <a href="collections/trekking.html" class="collection-item">
+                    <img src="assets/images/rail4.jpeg" alt="">
+                    <h3>TREKKING GEAR</h3>
+                </a>
+
+                <a href="collections/climbing.html" class="collection-item">
+                    <img src="assets/images/rail1.jpeg" alt="">
+                    <h3>CLIMBING ESSENTIALS</h3>
+                </a>
+
+                <a href="file:///C:/Users/HP/Downloads/peacock/collections/camping.html" class="collection-item">
+                    <img src="assets/images/camping2.jpeg" alt="">
+                    <h3>CAMPING</h3>
+                </a>
+
+                <a href="collections/footwear.html" class="collection-item">
+                    <img src="assets/images/footwear.jpeg" alt="">
+                    <h3>FOOTWEAR</h3>
+                </a>
+
+                <a href="collections/accessories.html" class="collection-item">
+                    <img src="assets/images/rahulkl.webp" alt="">
+                    <h3>ACCESSORIES</h3>
+                </a>
+
+                <a href="collections/gymwear.html" class="collection-item">
+                    <img src="assets/images/gymwear.jpeg" alt="">
+                    <h3>GYM WEAR</h3>
+                </a>
+
+                <a href="collections/sports-accessories.html" class="collection-item">
+                    <img src="assets/images/pvsindhu.jpeg" alt="">
+                    <h3>SPORT ACCESSORIES</h3>
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= MARQUEE ================= -->
+
+        <section class="marquee">
+
+            <div class="marquee-track">
+
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+                <span>SHOP NOW</span>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+            Venture-sport
+        </div>
+
+        <div class="footer-grid">
+
+            <div class="footer-column">
+
+                <h4>Shop</h4>
+
+                <a href="#">New</a>
+                <a href="#">Women</a>
+                <a href="#">Men</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>About</h4>
+
+                <a href="#">Story</a>
+                <a href="#">Journal</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Support</h4>
+
+                <a href="#">Contact</a>
+                <a href="#">Shipping</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Social</h4>
+
+                <a href="#">Instagram</a>
+                <a href="#">Pinterest</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+    <footer>
+
+    </footer>
+    <div class="account-modal" id="accountModal">
+
+        <div class="account-card">
+
+            <button class="close-modal" id="closeModal">
+                <i data-lucide="x"></i>
+            </button>
+
+            <h2>Sign in or create account</h2>
+
+            <button class="shop-btn">
+                Sign in with Venture Sport
+            </button>
+
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <div class="email-box">
+
+                <input type="email" placeholder="Email">
+
+                <button>
+                    <i data-lucide="arrow-right"></i>
+                </button>
+
+            </div>
+
+            <label class="newsletter">
+
+                <input type="checkbox">
+
+                Email me with news and offers
+
+            </label>
+
+            <div class="account-links">
+
+                <button>
+                    <i data-lucide="package"></i>
+                    Orders
+                </button>
+
+                <button>
+                    <i data-lucide="user-round"></i>
+                    Profile
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/main.js"></script>
+    <script src="js/slider.js"></script>
+
+</body>
+
+</html>

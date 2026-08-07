@@ -1,0 +1,260 @@
+
+    <section class="products">
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <span class="badge">NEW</span>
+
+                <button class="wishlist">
+                    <i data-lucide="heart"></i>
+                </button>
+
+                <img src="../assets/images/camping/tent.jpg" alt="Ultralight Tent">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category">TENTS</span>
+
+                <h3>Ultralight Alpine Tent</h3>
+
+                <div class="rating">
+
+                    ★★★★★
+
+                    <span>(128)</span>
+
+                </div>
+
+                <div class="price">
+
+                    ₹9,499
+
+                </div>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="wishlist">
+                    <i data-lucide="heart"></i>
+                </button>
+
+                <img src="../assets/images/camping/backpack.jpg" alt="Backpack">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category">BACKPACKS</span>
+
+                <h3>Explorer Trek Backpack</h3>
+
+                <div class="rating">
+
+                    ★★★★★
+
+                    <span>(94)</span>
+
+                </div>
+
+                <div class="price">
+
+                    ₹5,299
+
+                </div>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <span class="badge">SALE</span>
+
+                <button class="wishlist">
+                    <i data-lucide="heart"></i>
+                </button>
+
+                <img src="../assets/images/camping/stove.jpg" alt="Camping Stove">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category">COOKING</span>
+
+                <h3>Portable Camping Stove</h3>
+
+                <div class="rating">
+
+                    ★★★★★
+
+                    <span>(76)</span>
+
+                </div>
+
+                <div class="price">
+
+                    ₹2,199
+
+                </div>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="wishlist">
+                    <i data-lucide="heart"></i>
+                </button>
+
+                <img src="../assets/images/camping/chair.jpg" alt="Camping Chair">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category">FURNITURE</span>
+
+                <h3>Foldable Camping Chair</h3>
+
+                <div class="rating">
+
+                    ★★★★★
+
+                    <span>(58)</span>
+
+                </div>
+
+                <div class="price">
+
+                    ₹2,499
+
+                </div>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <button class="wishlist">
+                    <i data-lucide="heart"></i>
+                </button>
+
+                <img src="../assets/images/camping/lantern.jpg" alt="Lantern">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category">LIGHTING</span>
+
+                <h3>Rechargeable LED Lantern</h3>
+
+                <div class="rating">
+
+                    ★★★★★
+
+                    <span>(113)</span>
+
+                </div>
+
+                <div class="price">
+
+                    ₹1,299
+
+                </div>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <span class="badge">HOT</span>
+
+                <button class="wishlist">
+                    <i data-lucide="heart"></i>
+                </button>
+
+                <img src="../assets/images/camping/sleeping-bag.jpg" alt="Sleeping Bag">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category">SLEEPING BAGS</span>
+
+                <h3>Thermal Sleeping Bag</h3>
+
+                <div class="rating">
+
+                    ★★★★★
+
+                    <span>(146)</span>
+
+                </div>
+
+                <div class="price">
+
+                    ₹3,999
+
+                </div>
+
+                <button class="cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>

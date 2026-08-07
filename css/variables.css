@@ -1,0 +1,98 @@
+/* ==========================================
+   PEACOCK DESIGN SYSTEM
+========================================== */
+
+:root {
+
+    /* COLORS */
+
+    --clr-primary: #c16455;
+    --clr-primary-dark: #b35649;
+
+    --clr-black: #111111;
+    --clr-dark: #202020;
+    --clr-white: #ffffff;
+
+    --clr-gray-50: #fafafa;
+    --clr-gray-100: #f5f5f5;
+    --clr-gray-200: #eeeeee;
+    --clr-gray-300: #dddddd;
+    --clr-gray-400: #bdbdbd;
+    --clr-gray-500: #8f8f8f;
+    --clr-gray-600: #666666;
+    --clr-gray-700: #444444;
+
+    /* TYPOGRAPHY */
+
+    --font-heading: 'Chivo', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --fw-light: 300;
+    --fw-normal: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+    --fw-black: 900;
+
+    /* FONT SIZES */
+
+    --fs-xs: .75rem;
+    --fs-sm: .875rem;
+    --fs-base: 1rem;
+    --fs-md: 1.125rem;
+    --fs-lg: 1.25rem;
+    --fs-xl: 1.5rem;
+    --fs-2xl: 2rem;
+    --fs-3xl: 3rem;
+    --fs-4xl: 4rem;
+    --fs-5xl: 5rem;
+    --fs-6xl: 7rem;
+    --fs-7xl: 9rem;
+
+    /* CONTAINER */
+
+    --container-width: 1440px;
+
+    /* SPACING */
+
+    --space-1: .25rem;
+    --space-2: .5rem;
+    --space-3: .75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 3rem;
+    --space-8: 4rem;
+    --space-9: 5rem;
+    --space-10: 6rem;
+    --space-11: 8rem;
+    --space-12: 10rem;
+
+    /* BORDER RADIUS */
+
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-xl: 40px;
+    --radius-round: 999px;
+
+    /* SHADOWS */
+
+    --shadow-sm:
+        0 4px 12px rgba(0, 0, 0, .05);
+
+    --shadow-md:
+        0 10px 30px rgba(0, 0, 0, .08);
+
+    --shadow-lg:
+        0 20px 60px rgba(0, 0, 0, .12);
+
+    /* TRANSITIONS */
+
+    --transition-fast: .25s ease;
+
+    --transition-normal: .4s ease;
+
+    --transition-slow: .7s cubic-bezier(.19, 1, .22, 1);
+
+}

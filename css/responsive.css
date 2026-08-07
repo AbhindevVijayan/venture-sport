@@ -1,0 +1,35 @@
+/* ===========================
+TABLET
+=========================== */
+
+@media (min-width:768px) {
+
+    .collections {
+
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 14px;
+
+        padding: 18px;
+
+    }
+
+}
+
+/* ===========================
+DESKTOP
+=========================== */
+
+@media (min-width:1200px) {
+
+    .collections {
+
+        grid-template-columns: repeat(6, 1fr);
+
+        gap: 18px;
+
+        padding: 24px;
+
+    }
+
+}

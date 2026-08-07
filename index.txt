@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Peacock</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="header__left">
+
+            <button class="icon-btn">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <button class="icon-btn">
+                <i data-lucide="search"></i>
+            </button>
+
+        </div>
+
+        <div class="header__logo"></div>
+
+        <div class="header__right">
+
+            <button class="icon-btn">
+                <i data-lucide="user"></i>
+            </button>
+
+            <button class="icon-btn">
+                <i data-lucide="shopping-bag"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero__content">
+
+            <p class="hero__text">
+                Fashion for the wild at heart. Build your capsule collection and adorn it with iconic pieces to create a
+                style that's uniquely yours.
+            </p>
+
+            <h1 class="hero__title">
+                purelane-dev
+            </h1>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= COLLECTION GRID ================= -->
+
+        <section class="collections">
+
+            <div class="collection-card">
+
+                <img src="assets/images/collection-1.png" alt="">
+
+                <h3>COLLECTION TITLE</h3>
+
+            </div>
+
+            <div class="collection-card">
+
+                <img src="assets/images/collection-2.png" alt="">
+
+                <h3>COLLECTION TITLE</h3>
+
+            </div>
+
+            <div class="collection-card">
+
+                <img src="assets/images/collection-3.png" alt="">
+
+                <h3>COLLECTION TITLE</h3>
+
+            </div>
+
+            <div class="collection-card">
+
+                <img src="assets/images/collection-4.png" alt="">
+
+                <h3>COLLECTION TITLE</h3>
+
+            </div>
+
+            <div class="collection-card">
+
+                <img src="assets/images/collection-5.png" alt="">
+
+                <h3>COLLECTION TITLE</h3>
+
+            </div>
+
+            <div class="collection-card">
+
+                <img src="assets/images/collection-6.png" alt="">
+
+                <h3>COLLECTION TITLE</h3>
+
+            </div>
+
+        </section>
+        <!-- ================= FEATURED PRODUCT ================= -->
+
+        <section class="featured-product">
+
+            <div class="featured-product__image">
+
+                <img src="assets/images/featured-product.jpg" alt="Featured Product">
+
+            </div>
+
+            <div class="featured-product__content">
+
+                <p class="featured-product__eyebrow">
+                    FEATURED PRODUCT
+                </p>
+
+                <h2 class="featured-product__title">
+                    Orange Essentials Tee
+                </h2>
+
+                <p class="featured-product__description">
+                    Crafted with premium cotton for everyday comfort and timeless style.
+                </p>
+
+                <div class="featured-product__price">
+                    $29.99
+                </div>
+
+                <button class="featured-product__button">
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ================= SCRIPTS ================= -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
